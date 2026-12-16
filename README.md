@@ -70,3 +70,5 @@ The code is MIT licensed, and the recordings are CC0.
 ---
 
 <p align="center"><sub>Made by <a href="https://hollowbit.dev">Hollowbit Studio</a>. If Melodyshaper helped you, a ⭐ helps other people find it.</sub></p>
+
+Also from the maker: [Mendrail](https://mendrail.com/check), a free break test for apps built with AI tools.
